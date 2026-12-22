@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "@id": "https://kodstroi.ru/#org",
+  "name": "Код строителя",
+  "legalName": "ООО «Код строителя»",
+  "url": "https://kodstroi.ru/",
+  "telephone": "+79291677517",
+  "email": "kodstroi@yandex.com",
+  "sameAs": [
+    "https://yandex.ru/maps/org/kod_stroitelya/237241052631/",
+    "https://2gis.ru/kaliningrad/firm/70000001118516154"
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Калининград"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Калининградская область"
+    }
+  ],
+  "description": "Ремонт квартир под ключ в Калининграде и области, в том числе с дистанционным контролем. Приёмка квартир, обмеры, дизайн-проекты. Гарантия на ремонтные работы 2 года.",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Услуги Код строителя",
+    "url": "https://kodstroi.ru/uslugi/",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/remont-novostroyki/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ремонт квартиры в новостройке"
+        },
+        "description": "от 22 000 ₽/м²"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/remont-pod-klyuch-udalenno/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Удалённый ремонт под ключ"
+        },
+        "description": "от 22 000 ₽/м²"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/remont-vtorichki/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Капитальный ремонт вторичного жилья"
+        },
+        "description": "от 24 000 ₽/м²"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/kapitalnyy-remont/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Капитальный ремонт квартиры"
+        },
+        "description": "от 22 000 ₽/м²"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/kosmeticheskiy-remont/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Косметический ремонт"
+        },
+        "description": "от 16 000 ₽/м²"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/dizaynerskiy-remont/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Дизайнерский ремонт"
+        },
+        "description": "от 30 000 ₽/м²"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/remont-vannoy/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ремонт ванной комнаты"
+        },
+        "description": "от 90 000 ₽"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/remont-kuhni/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ремонт кухни в составе ремонта квартиры"
+        },
+        "description": "работы от 16 000 ₽/м²"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/priemka-kvartir",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Приёмка квартиры у застройщика"
+        },
+        "description": "8 000 ₽"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/obmernyy-plan",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Обмерный план"
+        },
+        "description": "1 000 ₽ за квартиру"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/dizayn-proekt",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Дизайн-проект"
+        },
+        "description": "от 2 300 ₽/м²"
+      },
+      {
+        "@type": "Offer",
+        "url": "https://kodstroi.ru/uslugi/dizayn-proekt/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Состав проекта и рабочие чертежи"
+        },
+        "description": "технический проект 1 200 ₽/м²"
+      }
+    ]
+  }
+}
